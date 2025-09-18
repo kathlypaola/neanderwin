@@ -1,0 +1,17 @@
+;---------------------------------------------------
+; Programa: Soma dois números novos
+; Autor: Kathly Paola
+; Data: 18-09-2025
+;---------------------------------------------------
+; Programa para somar dois números diferentes no NeanderWin
+
+ORG 0
+LDA 0        ; Carrega o valor de NUM_A no acumulador
+ADD 1        ; Soma o valor de NUM_B ao acumulador
+STA 2        ; Armazena o resultado em RESULTADO
+HLT          ; Termina a execução
+
+ORG 0
+DAT 7        ; NUM_A: Primeiro número
+DAT 4        ; NUM_B: Segundo número
+DAT 0        ; RESULTADO: Local para armazenar o resultado
